@@ -1,0 +1,30 @@
+/* ===================================================================
+   CONTACT & PARTNERS STYLESHEET
+   =================================================================== */
+@import url('../style.css');
+
+.contact-hero {
+  background-image: url('../asset/nunu3.jpg');
+}
+
+.faq-card {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-md);
+  padding: 20px;
+  margin-bottom: 14px;
+}
+
+.faq-card h4 {
+  color: var(--primary-dark);
+  font-size: 1.05rem;
+  font-weight: 700;
+  margin-bottom: 8px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.faq-card h4 i {
+  color: var(--accent);
+}

@@ -1,0 +1,51 @@
+/* ===================================================================
+   OBJECTIVES STYLESHEET
+   Imports Master Design System with dedicated Objectives styling
+   =================================================================== */
+@import url('../style.css');
+
+.objectives-hero {
+  background-image: url('../asset/object.jpg');
+}
+
+.objective-number {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  background: var(--primary);
+  color: #fff;
+  font-weight: 800;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 16px;
+  box-shadow: 0 4px 10px rgba(12, 74, 117, 0.25);
+}
+
+.kpi-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: var(--bg-surface);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  box-shadow: var(--shadow-sm);
+  margin-top: 30px;
+}
+
+.kpi-table th {
+  background: var(--primary);
+  color: #fff;
+  padding: 14px 18px;
+  text-align: left;
+  font-size: 0.9rem;
+}
+
+.kpi-table td {
+  padding: 14px 18px;
+  border-bottom: 1px solid var(--border-color);
+  font-size: 0.9rem;
+}
+
+.kpi-table tr:hover td {
+  background: #f8fafc;
+}

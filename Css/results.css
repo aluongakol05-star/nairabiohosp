@@ -1,0 +1,17 @@
+/* ===================================================================
+   RESULTS STYLESHEET
+   Imports Master Design System with dedicated Results & Outcomes styling
+   =================================================================== */
+@import url('../style.css');
+
+.results-hero {
+  background-image: url('../asset/nunu1.jpg');
+}
+
+.kpi-card-target {
+  font-size: 2rem;
+  font-weight: 900;
+  color: var(--secondary);
+  line-height: 1;
+  margin-bottom: 8px;
+}

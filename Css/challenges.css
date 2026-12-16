@@ -1,0 +1,29 @@
+/* ===================================================================
+   PROBLEM IDENTIFIED STYLESHEET
+   Imports Master Design System with dedicated Problem Analysis styles
+   =================================================================== */
+@import url('../style.css');
+
+.problem-hero {
+  background-image: url('../asset/nunu3.jpg');
+}
+
+.problem-metric-badge {
+  background: #fee2e2;
+  color: #991b1b;
+  font-weight: 700;
+  font-size: 0.8rem;
+  padding: 4px 10px;
+  border-radius: var(--radius-full);
+  display: inline-block;
+  margin-bottom: 10px;
+}
+
+.tree-card {
+  border-left: 4px solid var(--danger);
+  background: var(--bg-surface);
+  border-radius: var(--radius-md);
+  padding: 20px;
+  box-shadow: var(--shadow-sm);
+  margin-bottom: 16px;
+}

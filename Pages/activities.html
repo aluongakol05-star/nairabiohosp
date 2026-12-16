@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weekly Activities | Community Youth Education & Digital Skills Center</title>
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="../asset/logo.png">
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Master Stylesheet & Page Stylesheet -->
+    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="../Css/activities .css">
+</head>
+<body>
+
+    <!-- Top Announcement Bar -->
+    <div class="top-bar">
+        <div class="top-bar-inner">
+            <div class="top-bar-item">
+                <span class="top-bar-badge">Youth Empowerment</span>
+                <span>Transforming lives through digital literacy & vocational skills in Eldoret & Nairobi</span>
+            </div>
+            <div class="top-bar-item">
+                <i class="fa-solid fa-phone"></i>
+                <span>Hotline: +254 700 123 456</span>
+                <span style="margin: 0 8px; opacity: 0.4;">|</span>
+                <i class="fa-solid fa-location-dot"></i>
+                <span>Eldoret Hub & Nairobi Outreach</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Navigation Header -->
+    <header class="header-nav-wrapper">
+        <nav class="navbar" aria-label="Main Navigation">
+            <a href="../Index.html" class="brand-wrapper">
+                <img src="../asset/logo.png" alt="Center Logo" class="brand-logo">
+                <div class="brand-text">
+                    <h1>YOUTH SKILLS CENTER</h1>
+                    <span>Education & Digital Empowerment</span>
+                </div>
+            </a>
+
+            <!-- Navigation Links -->
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="/Index.html" class="nav-link"><i class="fa-solid fa-house"></i> Home</a></li>
+                <li><a href="/Pages/challenges.html" class="nav-link"><i class="fa-solid fa-triangle-exclamation"></i> challenges</a></li>
+                <li><a href="/Pages/project.html" class="nav-link"><i class="fa-solid fa-bullseye"></i> project</a></li>
+                <li><a href="/Pages/objectives.html" class="nav-link"><i class="fa-solid fa-list-check"></i> Objectives</a></li>
+                <li><a href="/Pages/activities.html" class="nav-link active"><i class="fa-solid fa-calendar-days"></i> Activities</a></li>
+                <li><a href="/Pages/results.html" class="nav-link"><i class="fa-solid fa-chart-line"></i> Results</a></li>
+                <li><a href="/Pages/contact.html" class="nav-link"><i class="fa-solid fa-handshake"></i>  Contact</a></li>
+            </ul>
+
+            <!-- Search Bar & Mobile Trigger -->
+            <div class="nav-actions">
+                <div class="search-box">
+                    <i class="fa-solid fa-magnifying-glass search-icon"></i>
+                    <input type="text" id="globalSearchInput" placeholder="Search project..." aria-label="Search content on this page">
+                    <button type="button" class="search-clear-btn" id="searchClearBtn" aria-label="Clear search">
+                        <i class="fa-solid fa-xmark"></i>
+                    </button>
+                </div>
+                <button type="button" class="mobile-toggle" id="mobileToggle" aria-label="Toggle navigation menu" aria-expanded="false">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Banner -->
+    <section class="page-hero" style="background-image: url('../asset/activie.jpg');">
+        <div class="page-hero-content">
+            <span class="hero-pill"><i class="fa-solid fa-person-running"></i> Community in Action</span>
+            <h1>OUR WEEKLY & ONGOING ACTIVITIES</h1>
+            <p class="hero-subtitle">
+                This is what we do every week with our youth in Eldoret. We learn together, we build together, we play together, and we rise together.
+            </p>
+            <div class="hero-buttons">
+                <a href="#activities-grid" class="btn btn-primary"><i class="fa-solid fa-calendar-check"></i> View All Activities</a>
+                <a href="results.html" class="btn btn-outline-white"><i class="fa-solid fa-chart-pie"></i> See Project Results</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Content Container -->
+    <main class="main-content">
+        <div class="container">
+
+            <!-- Dynamic Search Alert -->
+            <div class="search-alert" id="searchAlert">
+                <span id="searchAlertText">Showing search results</span>
+                <i class="fa-solid fa-filter"></i>
+            </div>
+
+            <!-- Weekly Schedule Highlights Strip -->
+            <section class="stats-strip" style="background: linear-gradient(135deg, #0f766e 0%, #0c4a75 100%);">
+                <div class="stats-grid">
+                    <div class="stat-item">
+                        <h4 style="font-size: 1.6rem;"><i class="fa-solid fa-clock"></i> Mon &ndash; Fri</h4>
+                        <p>Vocational & IT Workshops (Morning & Afternoon)</p>
+                    </div>
+                    <div class="stat-item">
+                        <h4 style="font-size: 1.6rem;"><i class="fa-solid fa-comments"></i> Wednesdays</h4>
+                        <p>1-on-1 Youth Mentorship & Life Guidance Circles</p>
+                    </div>
+                    <div class="stat-item">
+                        <h4 style="font-size: 1.6rem;"><i class="fa-solid fa-store"></i> Fridays</h4>
+                        <p>Entrepreneurship, Table Banking & Sales Clinics</p>
+                    </div>
+                    <div class="stat-item">
+                        <h4 style="font-size: 1.6rem;"><i class="fa-solid fa-futbol"></i> Saturdays</h4>
+                        <p>Sports Tournaments, Talent Shows & Cleanups</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Activities Section Header -->
+            <div class="section-header" id="activities-grid">
+                <span class="section-tag">Program Delivery</span>
+                <h2 class="section-title">Comprehensive Youth Development in Action</h2>
+                <p class="section-desc">
+                    Explore the six core weekly initiatives that transform vulnerable street youths into productive, confident craftspeople and community leaders.
+                </p>
+            </div>
+
+            <!-- 6 Activities Cards Grid -->
+            <div class="grid-3">
+                <!-- Activity 1 -->
+                <div class="card">
+                    <div class="card-icon-wrapper" style="background: #e0f2fe; color: #0284c7;">
+                        <i class="fa-solid fa-screwdriver-wrench"></i>
+                    </div>
+                    <span class="schedule-badge"><i class="fa-solid fa-clock"></i> Mon &ndash; Fri: 8:30 AM &ndash; 1:00 PM</span>
+                    <h3>1. Intensive Skills & Digital Workshops</h3>
+                    <p>
+                        Every week we train youth in tailoring, computer literacy & web design, hairdressing & cosmetology, modern greenhouse farming, and woodwork carpentry. They learn by doing with real tools and real customer projects.
+                    </p>
+                    <ul class="card-list">
+                        <li><i class="fa-solid fa-check"></i> Master tailoring machines, fabric cutting, and garment finishing</li>
+                        <li><i class="fa-solid fa-check"></i> Hands-on computer operation, digital forms, and graphic typing</li>
+                        <li><i class="fa-solid fa-check"></i> Wood fabrication, joint assembly, and modern furniture repairs</li>
+                    </ul>
+                </div>
+
+                <!-- Activity 2 -->
+                <div class="card">
+                    <div class="card-icon-wrapper" style="background: #f0fdf4; color: #16a34a;">
+                        <i class="fa-solid fa-hand-holding-heart"></i>
+                    </div>
+                    <span class="schedule-badge" style="background: #dcfce7; color: #166534;"><i class="fa-solid fa-clock"></i> Wednesdays: 2:00 PM &ndash; 4:30 PM</span>
+                    <h3>2. Dedicated Mentorship Circles</h3>
+                    <p>
+                        We sit down in structured, supportive groups with our youth. We listen to their personal struggles, family challenges, and emotional trauma, providing gentle guidance from role models who have walked the same path.
+                    </p>
+                    <ul class="card-list">
+                        <li><i class="fa-solid fa-check"></i> Safe, confidential one-on-one psychological counseling</li>
+                        <li><i class="fa-solid fa-check"></i> Goal setting, personal discipline, and conflict resolution</li>
+                        <li><i class="fa-solid fa-check"></i> Guest sessions with successful Eldoret alumni entrepreneurs</li>
+                    </ul>
+                </div>
+
+                <!-- Activity 3 -->
+                <div class="card">
+                    <div class="card-icon-wrapper" style="background: #fee2e2; color: #dc2626;">
+                        <i class="fa-solid fa-ban"></i>
+                    </div>
+                    <span class="schedule-badge" style="background: #fee2e2; color: #991b1b;"><i class="fa-solid fa-clock"></i> Bi-Weekly: Thursdays & Weekends</span>
+                    <h3>3. Anti-Drug Awareness & Rallies</h3>
+                    <p>
+                        We step out into schools, market centres, and high-risk estates across Eldoret to openly teach youth about the destructive dangers of drugs, alcohol, and crime, showing them how to say NO and choose a dignified life.
+                    </p>
+                    <ul class="card-list">
+                        <li><i class="fa-solid fa-check"></i> High school and primary school sensitization assemblies</li>
+                        <li><i class="fa-solid fa-check"></i> Street mobilization offering direct center enrollment for addicts</li>
+                        <li><i class="fa-solid fa-check"></i> Distribution of educational pamphlets and referral resources</li>
+                    </ul>
+                </div>
+
+                <!-- Activity 4 -->
+                <div class="card">
+                    <div class="card-icon-wrapper" style="background: #fef3c7; color: #d97706;">
+                        <i class="fa-solid fa-trophy"></i>
+                    </div>
+                    <span class="schedule-badge" style="background: #fef3c7; color: #92400e;"><i class="fa-solid fa-clock"></i> Saturdays: 8:00 AM &ndash; 12:30 PM</span>
+                    <h3>4. Sports Tournaments & Creative Arts</h3>
+                    <p>
+                        We organize community football tournaments, volleyball matches, music recordings, traditional dance, and talent expos so youth channel their physical energy, creativity, and passion into teamwork and positive self-worth.
+                    </p>
+                    <ul class="card-list">
+                        <li><i class="fa-solid fa-check"></i> Inter-estate football and netball league cups</li>
+                        <li><i class="fa-solid fa-check"></i> Spoken word poetry, acoustic music, and dance showcase</li>
+                        <li><i class="fa-solid fa-check"></i> Awarding medals, toolkits, and educational supplies to champions</li>
+                    </ul>
+                </div>
+
+                <!-- Activity 5 -->
+                <div class="card">
+                    <div class="card-icon-wrapper" style="background: #f3e8ff; color: #9333ea;">
+                        <i class="fa-solid fa-chart-line"></i>
+                    </div>
+                    <span class="schedule-badge" style="background: #f3e8ff; color: #6b21a8;"><i class="fa-solid fa-clock"></i> Fridays: 2:00 PM &ndash; 5:00 PM</span>
+                    <h3>5. Business Incubation & Market Days</h3>
+                    <p>
+                        We teach youth how to start real small enterprises, budget income, save in community groups, and market their products. We host pop-up sales stalls in Eldoret open markets to sell student-crafted clothes, crafts, and furniture.
+                    </p>
+                    <ul class="card-list">
+                        <li><i class="fa-solid fa-check"></i> Practical financial literacy, pricing, and bookkeeping clinics</li>
+                        <li><i class="fa-solid fa-check"></i> Table banking (Chama) savings training and seed capital access</li>
+                        <li><i class="fa-solid fa-check"></i> Selling student dresses, school uniforms, and wooden items</li>
+                    </ul>
+                </div>
+
+                <!-- Activity 6 -->
+                <div class="card">
+                    <div class="card-icon-wrapper" style="background: #e0f2fe; color: #0284c7;">
+                        <i class="fa-solid fa-broom"></i>
+                    </div>
+                    <span class="schedule-badge" style="background: #e0f2fe; color: #0369a1;"><i class="fa-solid fa-clock"></i> Monthly: Last Saturday of Month</span>
+                    <h3>6. Environmental Cleanup & Service</h3>
+                    <p>
+                        We clean our local estates, clear blocked drainage channels, plant trees in schools and public hospitals, and assist elderly or disabled neighbors. We teach our youth that genuine honor comes from serving one's community.
+                    </p>
+                    <ul class="card-list">
+                        <li><i class="fa-solid fa-check"></i> Plastic waste collection and recycling partnerships in Eldoret</li>
+                        <li><i class="fa-solid fa-check"></i> Tree-planting drives in collaboration with local environmental clubs</li>
+                        <li><i class="fa-solid fa-check"></i> Painting community clinics and repairing school benches</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Activity Photo Showcase -->
+            <section class="section-block" style="margin-top: 60px;">
+                <div class="section-header">
+                    <span class="section-tag">Moments in Action</span>
+                    <h2 class="section-title">Life at Our Training Center</h2>
+                    <p class="section-desc">Authentic glimpses of training workshops, sports, and community service projects.</p>
+                </div>
+
+                <div class="grid-3">
+                    <div class="card" style="padding: 12px; overflow: hidden;">
+                        <img src="../asset/activie.jpg" alt="Youth training session" style="height: 220px; width: 100%; object-fit: cover; border-radius: var(--radius-md);">
+                        <div style="padding: 12px 6px 4px 6px;">
+                            <h4 style="color: var(--primary-dark); font-size: 1.05rem; margin-bottom: 4px;">Hands-On Skills Class</h4>
+                            <p style="font-size: 0.85rem; color: var(--text-muted); margin: 0;">Students mastering practical techniques in our dedicated workshops.</p>
+                        </div>
+                    </div>
+
+                    <div class="card" style="padding: 12px; overflow: hidden;">
+                        <img src="../asset/nunu1.jpg" alt="Student project exhibition" style="height: 220px; width: 100%; object-fit: cover; border-radius: var(--radius-md);">
+                        <div style="padding: 12px 6px 4px 6px;">
+                            <h4 style="color: var(--primary-dark); font-size: 1.05rem; margin-bottom: 4px;">Mentorship Circle</h4>
+                            <p style="font-size: 0.85rem; color: var(--text-muted); margin: 0;">Building character, ethical resilience, and peer encouragement.</p>
+                        </div>
+                    </div>
+
+                    <div class="card" style="padding: 12px; overflow: hidden;">
+                        <img src="../asset/nunu2.jpg" alt="Community cleanup initiative" style="height: 220px; width: 100%; object-fit: cover; border-radius: var(--radius-md);">
+                        <div style="padding: 12px 6px 4px 6px;">
+                            <h4 style="color: var(--primary-dark); font-size: 1.05rem; margin-bottom: 4px;">Community Uplift Drive</h4>
+                            <p style="font-size: 0.85rem; color: var(--text-muted); margin: 0;">Giving back through environmental cleanliness and civic service.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div style="text-align: center; margin-top: 36px;">
+                    <a href="results.html" class="btn btn-primary"><i class="fa-solid fa-arrow-right"></i> Next: Review Our Project Results</a>
+                </div>
+            </section>
+
+        </div>
+    </main>
+
+    <!-- Professional Site Footer -->
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <!-- Col 1: Brand & Mission -->
+                <div class="footer-col footer-about">
+                    <h4>About the Center</h4>
+                    <p>
+                        The Community Youth Education & Digital Skills Center is dedicated to rescuing vulnerable youths from idleness and substance abuse by providing certified vocational skills, technology training, and direct pathways to employment.
+                    </p>
+                    <p style="color: #94a3b8; font-size: 0.82rem;">
+                        <em>"Skills, Hope, and a Better Future &mdash; No Youth Left Behind."</em>
+                    </p>
+                </div>
+
+                <!-- Col 2: Navigation Links -->
+                <div class="footer-col footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="/Index.html"><i class="fa-solid fa-angle-right"></i> Home</a></li>
+                        <li><a href="/Pages/challenges.html"><i class="fa-solid fa-angle-right"></i> Challenges</a></li>
+                        <li><a href="/Pages/project.html"><i class="fa-solid fa-angle-right"></i> project</a></li>
+                        <li><a href="/Pages/objectives.html"><i class="fa-solid fa-angle-right"></i> Strategic Objectives</a></li>
+                        <li><a href="/Pages/activities.html"><i class="fa-solid fa-angle-right"></i> Weekly Activities</a></li>
+                        <li><a href="/Pages/results.html"><i class="fa-solid fa-angle-right"></i> Results</a></li>
+                        <li><a href="/Pages/contact.html"><i class="fa-solid fa-angle-right"></i> Partners & Contact</a></li>
+                    </ul>
+                </div>
+
+                <!-- Col 3: Programs -->
+                <div class="footer-col footer-links">
+                    <h4>Training Tracks</h4>
+                    <ul>
+                        <li><a href="activities.html"><i class="fa-solid fa-angle-right"></i> Computer & Digital Skills</a></li>
+                        <li><a href="activities.html"><i class="fa-solid fa-angle-right"></i> Tailoring & Fashion Design</a></li>
+                        <li><a href="activities.html"><i class="fa-solid fa-angle-right"></i> Carpentry & Furniture Making</a></li>
+                        <li><a href="activities.html"><i class="fa-solid fa-angle-right"></i> Hairdressing & Beauty Care</a></li>
+                        <li><a href="activities.html"><i class="fa-solid fa-angle-right"></i> Entrepreneurship & Savings</a></li>
+                        <li><a href="activities.html"><i class="fa-solid fa-angle-right"></i> Anti-Drug Youth Mentorship</a></li>
+                    </ul>
+                </div>
+
+                <!-- Col 4: Contact -->
+                <div class="footer-col">
+                    <h4>Get In Touch</h4>
+                    <div class="footer-contact-item">
+                        <i class="fa-solid fa-location-dot"></i>
+                        <span>Main Hub: Kapsoya Center, Eldoret, Kenya<br>Outreach: Nairobi Community Hub</span>
+                    </div>
+                    <div class="footer-contact-item">
+                        <i class="fa-solid fa-phone"></i>
+                        <span>+254 700 123 456 / +254 711 987 654</span>
+                    </div>
+                    <div class="footer-contact-item">
+                        <i class="fa-solid fa-envelope"></i>
+                        <span>info@youthskills-eldoret.org</span>
+                    </div>
+                    <div class="footer-contact-item">
+                        <i class="fa-solid fa-clock"></i>
+                        <span>Mon - Sat: 8:00 AM - 5:30 PM</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Footer Bottom Strip -->
+            <div class="footer-bottom">
+                <p>&copy; 2026 Community Youth Education & Digital Skills Center. All Rights Reserved.</p>
+                <p>Designed for Youth Empowerment, Drug Prevention & Community Uplift.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button type="button" class="back-to-top" id="backToTop" aria-label="Scroll to top of page">
+        <i class="fa-solid fa-arrow-up"></i>
+    </button>
+
+    <!-- Global Javascript -->
+    <script src="../main.js"></script>
+</body>
+</html>
